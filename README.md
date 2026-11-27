@@ -1,4 +1,3 @@
-
 # Algoritmo de Prim aplicado a uma rede de irrigação
 
 ## Trabalho de Teoria dos Grafos
@@ -57,11 +56,36 @@ Exemplo de compilação com g++:
 g++ -std=c++17 PrimIrrigacao.cpp -o PrimIrrigacao
 ```
 
-A execução deve utilizar um dos arquivos de entrada
-de acordo com o formato de leitura implementado
-no programa.
 
-## 6. Resultados principais
+## 6. Execução do programa
+
+Após compilar o código, execute o programa utilizando
+um dos arquivos de entrada disponíveis.
+
+### Teste com o exemplo do professor
+
+```bash
+./PrimIrrigacao < exemplo_professor.txt
+```
+
+### Aplicação à rede de irrigação
+
+```bash
+./PrimIrrigacao < malha_irrigacao_9x9.txt
+```
+
+No Windows, utilizando o terminal MSYS2 UCRT64,
+os comandos acima também podem ser utilizados.
+
+Os arquivos de entrada devem estar na mesma pasta
+do programa compilado.
+
+O programa lê o número de vértices, o número de arestas
+e, em seguida, as conexões e os respectivos pesos.
+A execução começa pelo vértice 0.
+
+
+## 7. Resultados principais
 
 Para a rede de irrigação:
 
@@ -76,7 +100,7 @@ Para a rede de irrigação:
 Como todas as arestas possuem pesos iguais,
 existem múltiplas árvores geradoras mínimas.
 
-## 7. Considerações
+## 8. Considerações
 
 O algoritmo de Prim minimiza a soma dos
 comprimentos das arestas selecionadas.
